@@ -34,11 +34,25 @@ The training pipeline uses the Street View House Numbers (SVHN) dataset. Local p
 
 Although WideResNet achieved the best SVHN classification accuracy, the VGG16 transfer-learning model was often more robust during full-scene detection on natural images.
 
+## Learning Curves
+
+The README now uses the same figures referenced in the final report.
+
+![Custom CNN Learning Curve](docs/images/custom_cnn_learning_curve.png)
+![WideResNet Learning Curve](docs/images/wide_resnet_learning_curve.png)
+![VGG16 Learning Curve](docs/images/vgg16_learning_curve.png)
+
 ## Example Detection Images
 
-![Detection Example 1](docs/images/detection_example_1.png)
-![Detection Example 2](docs/images/detection_example_2.png)
-![Detection Example 3](docs/images/detection_example_3.png)
+![Detection Example 1](docs/images/detection_example_1_report.png)
+![Detection Example 2](docs/images/detection_example_2_report.png)
+![Detection Example 14](docs/images/detection_example_14_report.png)
+
+## Additional Qualitative Results
+
+![Detection Example 10](docs/images/detection_example_10_report.png)
+![Detection Example 11](docs/images/detection_example_11_report.png)
+![Detection Example 12](docs/images/detection_example_12_report.png)
 
 ## Architecture Overview
 
