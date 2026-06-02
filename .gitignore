@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+project_env/
+
+# Local IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Model artifacts and generated outputs
+checkpoints/
+graded_images/
+outputs/
+tmp/
+
+# Data assets kept local
+data/
+!data/.gitkeep
+
+# Report build artifacts
+report/*.aux
+report/*.dvi
+report/*.log
+report/*.out
+report/*.pdf
+
+# Keep public documentation assets
+!docs/
+!docs/**
