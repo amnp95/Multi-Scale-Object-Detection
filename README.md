@@ -1,4 +1,4 @@
-# End-to-End Digit Detection and Recognition Pipeline
+# Multi Scale Object Detection
 
 Developed a computer vision pipeline for detecting and recognizing digit sequences in natural images. The project combines region proposal, CNN-based classification, and post-processing to localize digits in unconstrained scene imagery using the SVHN dataset as the primary supervised training source.
 
